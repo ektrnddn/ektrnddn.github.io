@@ -1,4 +1,8 @@
-# Talks, posters, schools and workshops. `kind`: talk | school | workshop
+# Talks, posters, schools and workshops. `kind`: talk | school | workshop (or a label shown as is, e.g. "Invited talk")
+- { year: 2027, kind: "Invited talk", event: "249th AAS Meeting, special session: The NASA LISA Preparatory Science Program (January 2027)", place: "Salt Lake City, Utah" }
+- { year: 2026, kind: talk, event: "RESCEU-NBIA Workshop on Gravitational-Wave Sources", place: "University of Tokyo, Japan" }
+- { year: 2026, kind: "Invited talk", event: "Astrophysics Lunch Seminar", place: "Penn State University" }
+- { year: 2026, kind: workshop, event: "LSST EDP2 Time-Domain Workshop", place: "University of Pittsburgh" }
 - { year: 2026, kind: talk, event: "16th International LISA Symposium", place: "College Park, Maryland" }
 - { year: 2026, kind: talk, event: "8th Neighborhood Workshop", place: "Penn State University" }
 - { year: 2025, kind: school, event: "LISA School for Early-Career Scientists, a 2-week programme", place: "École de Physique des Houches, France" }

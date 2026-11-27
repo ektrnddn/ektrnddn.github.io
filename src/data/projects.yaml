@@ -30,12 +30,12 @@ thesis:
     figure_alt: Redshift versus projected separation for DESI DR1 dual AGN and literature candidates
     link: https://arxiv.org/abs/2607.27390
     live: https://ektrnddn.github.io/dualagn-explorer/
-  - title: "Cosmic Pairs: a DESI census of massive black hole binaries"
+  - title: "Cosmic Pairs II and III: sub-parsec massive black hole binaries in DESI and SDSS"
     short: "Cosmic Pairs: binaries in DESI"
     stage: Binary
     role: Leading the search
     status: In preparation
-    finding: "The first systematic search for sub-parsec binaries in DESI spectra: broad lines that shift between epochs, with autoencoders to tell orbital motion from ordinary variability."
+    finding: "The first systematic search for sub-parsec binaries in DESI: broad lines Doppler-shifted by orbital motion, measured with blrfit and flagged with autoencoders, then followed across SDSS and DESI spectra up to 25 years apart."
     figure: /figures/blrfit-classes.jpg
     figure_alt: Broad H-beta lines of four SDSS quasars, one of each profile class, as fitted by blrfit
     code: https://github.com/ektrnddn/blrfit

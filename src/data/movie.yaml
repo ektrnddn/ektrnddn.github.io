@@ -14,7 +14,7 @@ chapters:
     at: 17.5
     text: "Dynamical friction brings the black holes to the centre of the merger remnant, where they form a gravitationally bound binary with a separation below one parsec. Such systems are spatially unresolved except by VLBI at low redshift. Their orbital motion, however, Doppler-shifts the broad emission lines, and that shift changes over years to decades."
     projects:
-      - "Cosmic Pairs: a DESI census of massive black hole binaries"
+      - "Cosmic Pairs II and III: sub-parsec massive black hole binaries in DESI and SDSS"
   - name: Merger
     scale: gravitational waves
     at: 24

@@ -1,11 +1,11 @@
 - name: NASA LISA Preparatory Science Grant
   body: NASA
   years: 2023–2026
-  note: "PI: Antonella Palmese and Tiziana Di Matteo. 'Studying LISA sources using DESI and LIGO/Virgo/KAGRA', $687k."
+  note: "Graduate researcher supported by the $687k NASA grant 'Studying LISA sources using DESI and LIGO/Virgo/KAGRA' (PIs: Antonella Palmese, Tiziana Di Matteo)."
 - name: LSST Discovery Alliance Data Science Fellowship
   body: LSST Discovery Alliance
   years: 2025–2027
-  note: "Six one-week sessions: statistics and Bayesian inference (University of Pittsburgh, May 2025), image processing for wide-field surveys (Adler Planetarium, September 2025), machine learning for astrophysics (SkAI Institute, June 2026), scientific communication and data visualisation (UC San Diego, August 2026), and two more in 2026–27."
+  note: "Six one-week sessions: statistics and Bayesian inference (University of Pittsburgh, May 2025), image processing for wide-field surveys (Adler Planetarium, September 2025), machine learning for astrophysics (SkAI Institute, June 2026), scientific communication and data visualisation (UC San Diego, August 2026), time-series analysis (IPAC, November 2026), and one more in 2027."
 - name: Data Science Pathway, CI Pathways Program
   body: NSF Award 2417789, led by NCSA and PSC
   years: 2025

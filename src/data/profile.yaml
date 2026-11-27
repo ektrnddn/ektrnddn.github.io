@@ -46,7 +46,7 @@ advisors:
   - Tiziana Di Matteo
 collaborations:
   - name: DESI Collaboration
-    role: Project 249, Searching for Massive Black Hole Binaries in DESI
+    role: Searching for Massive Black Hole Binaries in DESI
     since: 2023
   - name: LISA Consortium
     role: Astrophysics Working Group; modelling dual AGN hosts and predicting massive black hole binary events with electromagnetic counterparts
@@ -56,7 +56,7 @@ links:
   orcid: https://orcid.org/0000-0001-6586-4297
   github: https://github.com/ektrnddn
   linkedin: https://www.linkedin.com/in/eka-dadiani
-  scholar: "TODO: Google Scholar profile URL"
+  scholar: https://scholar.google.com/citations?user=_k4aWfUAAAAJ
 research_interests:
   - Massive black hole physics and merger dynamics
   - Electromagnetic counterparts of gravitational-wave events
